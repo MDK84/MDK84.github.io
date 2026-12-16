@@ -7,7 +7,6 @@ tags: ["git", "programming"]
 author: "Me"
 showToc: true
 TocOpen: false
-draft: false
 hidemeta: false
 description: "Configuring git after installation"
 ShowReadingTime: true

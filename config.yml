@@ -1,10 +1,15 @@
 baseURL: "https://mdk84.github.io"
-languageCode: en-us
+locale: en-US
 # theme: "aafu"
 # enableRobotsTXT: true
 # sectionPagesMenu: main
 build:
   writeStats: true
+security:
+  node:
+    permissions:
+      disable: true
+
 params:
   title: MDK's Blog
   author: Me
@@ -25,8 +30,8 @@ params:
               <link rel="shortcut icon" href="favicon/favicon.ico">
 
   profile:
-    name: "MDK"
-    tagline: A student
+    name: "Mohammad Amin Dezhban"
+    tagline: Medicine Student and a programmer
     # location: "Earth"
     photo: "profile.jpg"
   social:
@@ -36,7 +41,7 @@ params:
         url: "mailto:mdk84@duck.com"
         title: Email
       - icon: fab fa-linkedin-in
-        url: "https://www.linkedin.com/in/m-dk-535997242/"
+        url: "https://www.linkedin.com/in/mdk84/"
         title: LinkedIn
       - icon: fab fa-stack-overflow
         url: "https://stackoverflow.com/users/14660291/m-dk"
@@ -44,9 +49,9 @@ params:
       - icon: fab fa-github
         url: "https://github.com/MDK84"
         title: GitHub
-      - icon: fab fa-twitter
-        url: "https://twitter.com/MDK_84"
-        title: Twitter
+      # - icon: fab fa-twitter
+      #   url: "https://twitter.com/"
+      #   title: Twitter
       # - icon: fab fa-orcid
       #   url: "#"
       #   title: Orcid
@@ -68,11 +73,15 @@ params:
   aboutme:
     title: About Me
     icon: fas fa-user
-    description: "Hello there. I’m MDK. I'm interested in science and also programming. I've gotten my diploma of science from Allameh Amini Highschool.
-      I have made a mobile game that is called 'Covid 19'. The purpose of making the game was informing others about the dangers of the virus and recommending people to wear mask outside and wash their hands. It was developed by our team of 3 people called 'Doostan Khaas'. A friend of mine and I were coding the game and another friend of mine was working on music and debugging it.
-      I have experienced making websites and working with HTML, CSS and JS. I have worked with programming languages, like Python, C#, C++ and Java, but my main programming language is Python.
-      I have worked on a short film in 2018. Its name is 'The Dark Way'. It's goal was to warn others about the problems of social network addiction and the content you see on the internet and suggesting them to try to talk to psychologists.
-      Feel free to talk to me in the platforms I've linked."
+    description: "Hello there. I'm Mohammad Amin Dezhban (Known as MDK on some of my social media pages).\n
+      I'm interested in medicine, music, tech stuff and also programming.\n
+      I've gotten my diploma of science from Allameh Amini Highschool. I have been accepted to Tabriz University of Medical Sciences in medicine and I have started my studies there in 2025.\n
+      I have made a mobile game that is called 'Covid 19'. The purpose of making the game was informing others about the dangers of the virus and recommending people to wear mask outside and wash their hands. The game was developed by our team of 3 people called 'Doostan Khaas'. A friend of mine (Ali) and I were coding the game and another friend of mine (Komeil) was working on music and debugging it. We worked on the project for a year and after the highschool, we couldn't continue, because the team members had their own seperate paths and commitments, but still I'm happy that it happened. 'Who wouldn't be? :)'.\n
+      You can check it out here if you were interested: [Game](https://myket.ir/app/com.Dostan_Khass.covid19_game)\n
+      I have experienced making websites and working with HTML, CSS and JS. I have worked with programming languages, like Python, C#, C++ and Java, but my main programming language is Python.\n
+      I have worked on a short film as editor and camera-man in 2018. Its name is 'The Dark Way'. The film's goal was to warn others about the problems of social network addiction and the content you can see on the internet, and suggesting them to try to talk with a therapist if they need help.\n
+      My certificates are on the linkedIn page. You can check them out there.\n
+      Feel free to talk to me on the platforms I've linked this page."
   # experience:
   #   title: Experiences
   #   icon: fas fa-briefcase
@@ -96,6 +105,9 @@ params:
       - degree: Diploma in science
         college: Allame Amini Highschool
         dates: 2021 - 2024
+      - degree: Doctor of Medicine (M.D)
+        college: Tabriz University of Medical Sciences
+        dates: 2025 - 2032
         # thesis_title: "Final Exams"
         # thesis_url: "#"
       # - degree: M.S. in Subject
@@ -146,9 +158,9 @@ params:
     title: Projects
     icon: fas fa-project-diagram
     list:
-      - title: Project 1
+      - title: Project Campus
         url: "#"
-        description: Nothing
+        description: A project that I'm working on to help students with their campus life.
       # - title: Project 2
       #   url: "#"
       #   description: Description of the project
@@ -159,22 +171,31 @@ params:
       #   url: "#"
       #   description: Description of the project
   skill:
-    title: To do list
+    title: My skills
     panelId: skill-panel
     icon: fas fa-cogs
     list:
-      - skill: Waiting for the exam's result
+      - skill: Medical Knowledge
+        skillrating: 20
+      - skill: English
+        skillrating: 80
+      - skill: Python
+        skillrating: 90
+      - skill: Computer Knowledge
         skillrating: 95
+      
       # - skill: Skill 4
       #   skillrating: 50
   hobby:
     title: Hobbies
     icon: fas fa-gamepad
     list:
-      - hobby: Playing video games (mostly Counter-Strike 2 these days)
-      - hobby: Programming
       - hobby: Listening to music
-      - hobby: Learning English
+      - hobby: Learning and reading English
+      - hobby: Playing video games (interested in story-driven games)
+      - hobby: Programming
+      
+      
 # menu :
 #     main:
 #         - identifier: home
