@@ -5,7 +5,7 @@
   <p class="mb-1">{{ .Date.Format "January 2, 2006" }}</p>
   <p>&mdash;</p>
 </div>
-<div class="content">
+<div class="content{{ if eq .Section "farsi" }} rtl-content{{ end }}">
   {{ .Content }}
 </div>
 </div>
