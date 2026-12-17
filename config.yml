@@ -73,15 +73,24 @@ params:
   aboutme:
     title: About Me
     icon: fas fa-user
-    description: "Hello there. I'm Mohammad Amin Dezhban (Known as MDK on some of my social media pages).\n
-      I'm interested in medicine, music, tech stuff and also programming.\n
-      I've gotten my diploma of science from Allameh Amini Highschool. I have been accepted to Tabriz University of Medical Sciences in medicine and I have started my studies there in 2025.\n
-      I have made a mobile game that is called 'Covid 19'. The purpose of making the game was informing others about the dangers of the virus and recommending people to wear mask outside and wash their hands. The game was developed by our team of 3 people called 'Doostan Khaas'. A friend of mine (Ali) and I were coding the game and another friend of mine (Komeil) was working on music and debugging it. We worked on the project for a year and after the highschool, we couldn't continue, because the team members had their own seperate paths and commitments, but still I'm happy that it happened. 'Who wouldn't be? :)'.\n
-      You can check it out here if you were interested: [Game](https://myket.ir/app/com.Dostan_Khass.covid19_game)\n
-      I have experienced making websites and working with HTML, CSS and JS. I have worked with programming languages, like Python, C#, C++ and Java, but my main programming language is Python.\n
-      I have worked on a short film as editor and camera-man in 2018. Its name is 'The Dark Way'. The film's goal was to warn others about the problems of social network addiction and the content you can see on the internet, and suggesting them to try to talk with a therapist if they need help.\n
-      My certificates are on the linkedIn page. You can check them out there.\n
-      Feel free to talk to me on the platforms I've linked this page."
+    description: |
+      Hello there. I'm Mohammad Amin Dezhban (Known as MDK on some of my social media pages).
+
+      I'm interested in medicine, music, tech stuff and also programming.
+
+      I've gotten my diploma of science from Allameh Amini Highschool. I have been accepted to Tabriz University of Medical Sciences in medicine and I have started my studies there in 2025.
+
+      I have made a mobile game that is called 'Covid 19'. The purpose of making the game was informing others about the dangers of the virus and recommending people to wear mask outside and wash their hands. The game was developed by our team of 3 people called 'Doostan Khaas'. A friend of mine (Ali) and I were coding the game and another friend of mine (Komeil) was working on music and debugging it. We worked on the project for a year and after the highschool, we couldn't continue, because the team members had their own seperate paths and commitments, but still I'm happy that it happened. 'Who wouldn't be? :)'.
+
+      You can check it out here if you were interested: [Game](https://myket.ir/app/com.Dostan_Khass.covid19_game)
+
+      I have experienced making websites and working with HTML, CSS and JS. I have worked with programming languages, like Python, C#, C++ and Java, but my main programming language is Python.
+
+      I have worked on a short film as editor and camera-man in 2018. Its name is 'The Dark Way'. The film's goal was to warn others about the problems of social network addiction and the content you can see on the internet, and suggesting them to try to talk with a therapist if they need help.
+
+      My certificates are on the linkedIn page. You can check them out there.
+
+      Feel free to talk to me on the platforms I've linked on this page.
   # experience:
   #   title: Experiences
   #   icon: fas fa-briefcase

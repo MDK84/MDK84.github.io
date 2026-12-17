@@ -18,11 +18,20 @@
     font-style: normal;
     font-display: swap;
 }
+/*Persian language RTL fix*/
 html body {
     font-family: "Vazirmatn", sans-serif;
 }
 html[lang="fa"] body {
     direction: rtl;
+    text-align: right;
+}
+/* Persian blog posts rtl fix*/
+html[lang="fa"] .content {
+    direction: rtl;
+    text-align: right;
+}
+html[lang="fa"] .content :is(h1, h2, h3, h4, h5, p, li, blockquote) {
     text-align: right;
 }
 @layer components {
