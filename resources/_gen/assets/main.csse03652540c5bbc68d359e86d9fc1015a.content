@@ -1623,11 +1623,19 @@ html[lang="fa"] body {
     direction: rtl;
     text-align: right;
 }
-/* Persian blog posts rtl fix*/
-html[lang="fa"] .content {
+/* Persian blog posts RTL */
+.rtl-content {
     direction: rtl;
     text-align: right;
 }
-html[lang="fa"] .content :is(h1, h2, h3, h4, h5, p, li, blockquote) {
+.rtl-content h1,
+.rtl-content h2,
+.rtl-content h3,
+.rtl-content h4,
+.rtl-content h5,
+.rtl-content p,
+.rtl-content li,
+.rtl-content blockquote {
+    direction: rtl;
     text-align: right;
 }
